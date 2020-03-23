@@ -1,5 +1,6 @@
-### 金山云直播Demo分两个安装包，[直播端（观众端）](http://d.6short.com/62fh)和
-  推流端：[推流端（主播端）](http://d.6short.com/tqz1)
+### 金山云直播Demo分两个安装包
+  [直播端（观众端）](http://d.6short.com/62fh)和
+  [推流端（主播端）](http://d.6short.com/tqz1)
 
 ### 开始推流：
 1. 下载安装后，开启需要的权限
